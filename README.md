@@ -1,4 +1,4 @@
-<p align="center"><img src="src/main/resources/assets/extragenerators/icon.png" width="128" height="128" alt="Extra Generators - Unofficial Fix"></p>
+<p align="center"><img src="src/main/resources/assets/extragenerators/icon.png" width="128" height="128" alt="Extra Generators - Unofficial Port"></p>
 <h1 align="center">Extra Generators - Unofficial Fix</h1>
 <p align="center">Fixes and improvements for Extra Generators on Fabric 1.20.1.</p>
 
