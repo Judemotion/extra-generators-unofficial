@@ -1,0 +1,1 @@
+package io.github.lucaargolo.extragenerators.common.resource; public class ResourceCompendium { public static final ResourceCompendium INSTANCE=null; public final BlockTemperatureResource getBLOCK_TEMPERATURE(){return null;} }

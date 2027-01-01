@@ -1,0 +1,29 @@
+[
+  {
+    "ingredient": {
+      "item": "minecraft:dragon_breath"
+    },
+    "fuel": {
+      "burnTime": 20,
+      "energyOutput": 40960
+    }
+  },
+  {
+    "ingredient": {
+      "item": "minecraft:dragon_head"
+    },
+    "fuel": {
+      "burnTime": 2000,
+      "energyOutput": 4096000
+    }
+  },
+  {
+    "ingredient": {
+      "item": "minecraft:dragon_egg"
+    },
+    "fuel": {
+      "burnTime": 24000,
+      "energyOutput": 49152000
+    }
+  }
+]

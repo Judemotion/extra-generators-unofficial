@@ -1,0 +1,1 @@
+package io.github.lucaargolo.extragenerators.compat; public final class JeiRecipe { public final java.util.List<JeiInput> getInputs(){return null;} public final Integer getTemperature(){return null;} }

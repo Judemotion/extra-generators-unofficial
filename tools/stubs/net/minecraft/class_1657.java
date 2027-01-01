@@ -1,0 +1,1 @@
+package net.minecraft; public class class_1657 { public class_1703 field_7512; public boolean method_7294(){return true;} public boolean method_5715(){return false;} public class_1799 method_5998(class_1268 h){return null;} }

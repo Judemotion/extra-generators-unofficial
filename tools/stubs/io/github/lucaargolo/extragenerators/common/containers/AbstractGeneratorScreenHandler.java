@@ -1,0 +1,2 @@
+package io.github.lucaargolo.extragenerators.common.containers; import io.github.lucaargolo.extragenerators.common.blockentity.*;
+public abstract class AbstractGeneratorScreenHandler<S extends AbstractGeneratorScreenHandler<S,B>,B extends AbstractGeneratorBlockEntity<B>> extends net.minecraft.class_1703 { public final B getEntity(){return null;} public boolean method_7597(net.minecraft.class_1657 p){return false;} }

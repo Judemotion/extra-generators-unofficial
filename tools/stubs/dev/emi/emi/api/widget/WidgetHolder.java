@@ -1,0 +1,1 @@
+package dev.emi.emi.api.widget; public interface WidgetHolder { DrawableWidget addDrawable(int x,int y,int w,int h,DrawableWidget.DrawableWidgetConsumer c); SlotWidget addSlot(dev.emi.emi.api.stack.EmiIngredient i,int x,int y); }

@@ -1,0 +1,5 @@
+{
+  "screen.extragenerators.thermo.hint": "Chaud et froid face à face",
+  "screen.extragenerators.thermo.one_axis": "1 paire de faces : %s E/t",
+  "screen.extragenerators.thermo.three_axes": "3 paires (X, Y, Z) : %s E/t"
+}

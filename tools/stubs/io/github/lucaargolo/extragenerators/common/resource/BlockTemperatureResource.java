@@ -1,0 +1,1 @@
+package io.github.lucaargolo.extragenerators.common.resource; public class BlockTemperatureResource { public final java.util.LinkedHashMap<net.minecraft.class_2248,Integer> getClientTemperatureMap(){return null;} }
